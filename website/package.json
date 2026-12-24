@@ -1,0 +1,15 @@
+{
+  "name": "taktrix-systems-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static business website for Taktrix Systems — Engineered for Every Cycle",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
